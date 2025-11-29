@@ -14,7 +14,7 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Kkarhua"
+rootProject.name = "Sativamente"
 include(":app")
 
  
