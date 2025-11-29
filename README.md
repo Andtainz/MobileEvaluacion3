@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # 📱 Proyecto Móvil – Gestión de Aplicación Para GrownShop
 
@@ -94,3 +95,7 @@ Proyecto_Movil/
 ---
 
 👉 ¿Quieres que te arme también un **diagrama visual del flujo** (en Mermaid o imagen) para complementar el README y que se entienda mejor el recorrido del usuario?
+=======
+# MobileEvaluacion3
+Mejoras
+>>>>>>> 9156b0058ba4759fed92395832945f31bc91eec8
