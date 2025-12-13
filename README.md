@@ -2,7 +2,7 @@
 
 # 📱 Proyecto Móvil – Gestión de Aplicación Para GrownShop
 
-**Autor:** Joshua Mardonez
+**Autor:** Joshua MardoneS
 
 ## 🚀 Descripción
 
