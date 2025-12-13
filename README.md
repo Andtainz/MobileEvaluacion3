@@ -7,7 +7,8 @@
 ## 🚀 Descripción
 
 Este proyecto corresponde a una aplicación móvil desarrollada como parte de un taller académico.
-El objetivo principal es implementar un flujo de navegación que permita al usuario:
+El objetivo principal es implementar un flujo de navegación que permita al usuA
+ario:
 
 * Autenticarse en el sistema (login/registro).
 * Acceder a un conjunto de funcionalidades principales.
